@@ -6,7 +6,7 @@ An interactive Tableau dashboard that analyses employee attrition across job rol
 
 📁 **More Tableau projects:** https://public.tableau.com/app/profile/sifa.momin/vizzes
 
-![HR Analytics Dashboard](images/dashboard.png)
+![HR Analytics Dashboard](images/Hr Analytics Dashboard.png)
 
 ## Key KPIs
 | Metric | Value |
