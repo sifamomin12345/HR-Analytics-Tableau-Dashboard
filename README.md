@@ -20,7 +20,7 @@ An interactive Tableau dashboard that analyses employee attrition across job rol
 - **Attrition Count by Age Band:** donut charts split by gender
 - **Attrition Rate by Job Role:** bar chart of Yes/No attrition per role
 - **Attrition by Department:** pie chart (HR, R&D, Sales)
-- **Attrition by Gender:** lollipop chart comparing attrition between female and male employees
+- **Current Employees by Gender:** lollipop chart showing the gender split of the current workforce (Female 501, Male 732)
 - **Job Role filter** for interactive exploration
 
 ## Key Insights
